@@ -1,0 +1,205 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36" version="29.6.1">
+  <diagram id="low-altitude-sensing-swimlane" name="低空感知平台作业流程泳道图">
+    <mxGraphModel dx="1952" dy="1510" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1960" pageHeight="1060" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lane1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1110" width="320" x="60" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1110" width="510" x="380" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lane3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1110" width="360" x="887" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lane4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1110" width="360" x="1247" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lane5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1110" width="370" x="1607" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1Title" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;" value="业务人员 / 运营人员" vertex="1">
+          <mxGeometry height="50" width="320" x="60" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2Title" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;" value="低空感知平台" vertex="1">
+          <mxGeometry height="50" width="510" x="380" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lane3Title" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;" value="无人机 / 自动机场" vertex="1">
+          <mxGeometry height="50" width="360" x="887" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lane4Title" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;" value="数据中心 / 算法中心" vertex="1">
+          <mxGeometry height="50" width="360" x="1247" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lane5Title" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;" value="态势大屏" vertex="1">
+          <mxGeometry height="50" width="370" x="1607" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;" value="开始" vertex="1">
+          <mxGeometry height="50" width="160" x="140" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="demand" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="作业需求发起&lt;br&gt;巡检 / 应急 / 采集" vertex="1">
+          <mxGeometry height="70" width="230" x="105" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="scenario" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;" value="场景选择&lt;br&gt;森林防火 / 应急救援&lt;br&gt;桥梁 / 燃气 / 供排水 / 供热" vertex="1">
+          <mxGeometry height="95" width="250" x="95" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="reviewResult" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="查看成果与复盘&lt;br&gt;确认闭环" vertex="1">
+          <mxGeometry height="70" width="230" x="95" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="mapLoad" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="低空感知一张图加载&lt;br&gt;设备 / 航线 / 图层 / 网格" vertex="1">
+          <mxGeometry height="75" width="230" x="480" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="route" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="航线选择或编辑&lt;br&gt;航点 / 面状 / 立体航线" vertex="1">
+          <mxGeometry height="75" width="230" x="480" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="plan" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="任务计划编排&lt;br&gt;区域 / 设备 / 时间 / 策略" vertex="1">
+          <mxGeometry height="75" width="230" x="480" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="check" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;" value="作业条件校核&lt;br&gt;设备 / 空域 / 气象 / 通信" vertex="1">
+          <mxGeometry height="110" width="180" x="505" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="dispatch" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="任务下发&lt;br&gt;过程监控" vertex="1">
+          <mxGeometry height="70" width="105" x="760" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="adjust" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;" value="调整航线或任务参数" vertex="1">
+          <mxGeometry height="50" width="190" x="500" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="deviceReady" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="设备准备&lt;br&gt;机场 / 飞机 / 载荷自检" vertex="1">
+          <mxGeometry height="75" width="230" x="952" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="takeoff" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="起飞并执行航线&lt;br&gt;自动巡检 / 手动接管" vertex="1">
+          <mxGeometry height="75" width="230" x="952" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="collect" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="现场数据采集&lt;br&gt;视频 / 影像 / 遥测 / 轨迹" vertex="1">
+          <mxGeometry height="75" width="230" x="952" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="return" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="返航降落&lt;br&gt;设备状态回传" vertex="1">
+          <mxGeometry height="70" width="230" x="952" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="dataAccess" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="数据接入与入库&lt;br&gt;原始数据 / 飞行日志" vertex="1">
+          <mxGeometry height="75" width="230" x="1312" y="491" as="geometry" />
+        </mxCell>
+        <mxCell id="algorithm" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="算法识别与分析&lt;br&gt;端侧 / 云侧 / 多时相" vertex="1">
+          <mxGeometry height="75" width="230" x="1312" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="verify" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="人工复核与标注&lt;br&gt;事件线索确认" vertex="1">
+          <mxGeometry height="75" width="230" x="1312" y="734" as="geometry" />
+        </mxCell>
+        <mxCell id="report" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="成果归档与报告生成&lt;br&gt;任务成果包 / 对象档案" vertex="1">
+          <mxGeometry height="75" width="230" x="1312" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="situation" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="态势感知展示&lt;br&gt;实时画面 / 任务概况" vertex="1">
+          <mxGeometry height="75" width="230" x="1667" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="event" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="异常告警与事件流水&lt;br&gt;位置标注 / 处置跟踪" vertex="1">
+          <mxGeometry height="75" width="230" x="1667" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="statistics" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;align=center;verticalAlign=middle;" value="飞行记录与统计分析&lt;br&gt;里程 / 航时 / 任务趋势" vertex="1">
+          <mxGeometry height="75" width="230" x="1667" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;" value="结束" vertex="1">
+          <mxGeometry height="40" width="80" x="170" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="demand" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="demand" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="scenario" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="scenario" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="mapLoad" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="418" />
+              <mxPoint x="400" y="200" />
+              <mxPoint x="595" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="mapLoad" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="route" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="route" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="plan" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="plan" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="check" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="check" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=14;" target="dispatch" value="通过">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="check" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;fontColor=#000000;fontSize=14;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="adjust" value="不通过">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="adjust" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=14;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="plan" value="重新编排">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="805" />
+              <mxPoint x="430" y="528" />
+            </Array>
+            <mxPoint x="430" y="900" as="sourcePoint" />
+            <mxPoint x="430" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="dispatch" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="deviceReady" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="813" y="200" />
+              <mxPoint x="1067" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="deviceReady" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="takeoff" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="takeoff" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="collect" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="collect" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="return" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="collect" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="dataAccess" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="dataAccess" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="algorithm" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="algorithm" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="verify" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="verify" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="report" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;fontColor=#000000;fontSize=14;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="实时展示">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1182" y="412.5" as="sourcePoint" />
+            <mxPoint x="1667" y="412.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="situation" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="event" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="event" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="statistics" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="report" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=14;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="statistics" value="成果应用">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1647" y="888" />
+              <mxPoint x="1647" y="643" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="statistics" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="reviewResult" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1715" y="1065" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="reviewResult" style="endArrow=block;html=1;rounded=0;strokeColor=#000000;edgeStyle=orthogonalEdgeStyle;" target="end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
